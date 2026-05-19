@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @mirkomaverik992
-- 👀 I’m interested in PROGRAMMING
-- 🌱 I’m currently learning JAVASCRIPT-and various programming lenguage
+- 👀 I’m interested in NETWORKING
+- 🌱 I’m currently learning all Networking concept 
 - 💞️ I’m looking to collaborate on THE WORLD
 - 📫 How to reach me (ferracci.mirko@gmail.com)
 
