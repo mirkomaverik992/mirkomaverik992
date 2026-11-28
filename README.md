@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @mirkomaverik992
 - 👀 I’m interested in NETWORKING , LINUX and WINDOWS
-- 🌱 I’m currently learning all Networking concept 
+- 🌱 I’m currently learning all Networking syadmin and security concepts 
 - 💞️ I’m looking to collaborate on THE WORLD
 
 
